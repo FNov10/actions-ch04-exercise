@@ -10,5 +10,7 @@ jobs:
               uses: actions/setup-node@v7
               with:
                 node-version: '18'
+            - name: Install package
+              run: npm ci
             - name: Run Linter
               run: npm run lint
