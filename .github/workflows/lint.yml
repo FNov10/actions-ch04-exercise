@@ -14,3 +14,6 @@ jobs:
               run: npm ci
             - name: Run Linter
               run: npm run lint
+            - name: Check github event
+              run: echo ${{ github.event }}
+
