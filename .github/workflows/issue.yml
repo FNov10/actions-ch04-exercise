@@ -1,0 +1,10 @@
+name: New Issue
+on: issues
+jobs:
+    Output_Event_Context:
+        runs-on: ubuntu-slim
+        steps:
+            - name: Checkout Repo
+              uses: actions/checkout@v3
+            - name: Echo the event
+              run: echo "${{ github.event }}"
